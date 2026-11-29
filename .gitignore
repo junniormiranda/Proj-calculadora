@@ -1,0 +1,3 @@
+# Executaveis gerados pela compilacao
+*.exe
+*.o
