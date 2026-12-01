@@ -16,7 +16,8 @@ static void limpar_entrada(void) {
 }
 
 
- //Mostra a mensagem recebida e le um numero decimal, repetindo a pergunta ate o usuario digitar um valor valido.
+ //Mostra a mensagem recebida e le um numero decimal, repetindo a pergunta ate o 
+ //usuario digitar um valor valido.
 static int ler_numero(const char *mensagem, double *valor) {
     while (1) {
         printf("%s", mensagem);
